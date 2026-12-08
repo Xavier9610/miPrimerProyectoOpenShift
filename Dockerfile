@@ -3,8 +3,8 @@ FROM python:3.12-slim
 
 WORKDIR /app
 
-COPY main.py .
+COPY hola_mundo.py .
 
 EXPOSE 8000
 
-CMD ["python", "main.py"]
+CMD ["python", "hola_mundo.py"]
