@@ -1,0 +1,21 @@
+name: Build Docker image
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Docker Login
+        run: docker login -u edisonpaul4 -p ${{ secrets.DOCKERHUB_PAT }}
+      - name: Build Docker image
+        run: docker build -t edisonpaul4/mi-segunda-imagen:${{ github.run_id }} .
+      - name: Push Docker image
+        run: docker push edisonpaul4/mi-segunda-imagen:${{ github.run_id }}
