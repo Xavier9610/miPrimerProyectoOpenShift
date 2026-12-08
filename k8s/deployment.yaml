@@ -1,0 +1,26 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mi-segunda-app
+  namespace: vm-alumno-29
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: mi-segunda-app
+  template:
+    metadata:
+      labels:
+        app: mi-segunda-app
+    spec:
+      containers:
+        - name: mi-segunda-app
+          image: xavier961002/mi-segunda-imagen:latest
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 8000
+              protocol: TCP
+          readinessProbe:
+            httpGet:
+              path: /
+              port: 8000
