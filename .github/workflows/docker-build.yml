@@ -23,4 +23,6 @@ jobs:
         with:
           context: .
           push: true
-          tags: xavier961002/mi-segunda-imagen:${{ github.run_id }}
+          tags: |
+            xavier961002/mi-segunda-imagen:${{ github.run_id }}
+            xavier961002/mi-segunda-imagen:latest

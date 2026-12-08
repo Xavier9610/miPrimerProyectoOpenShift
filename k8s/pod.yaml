@@ -8,5 +8,5 @@ metadata:
 spec:
   containers:
     - name: mi-segunda-imagen
-      image: xavier961002/mi-segunda-imagen:${{ github.run_id }}
+      image: xavier961002/mi-segunda-imagen:latest
       imagePullPolicy: Always
