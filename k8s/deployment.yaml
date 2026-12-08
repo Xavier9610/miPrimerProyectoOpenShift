@@ -17,6 +17,9 @@ spec:
         - name: mi-segunda-app
           image: xavier961002/mi-segunda-imagen:latest
           imagePullPolicy: Always
+          envFrom:
+            - configMapRef:
+                name: mi-segunda-app-config
           resources:
             requests:
               cpu: 100m
