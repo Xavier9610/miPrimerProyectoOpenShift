@@ -17,6 +17,13 @@ spec:
         - name: mi-segunda-app
           image: xavier961002/mi-segunda-imagen:latest
           imagePullPolicy: Always
+          resources:
+            requests:
+              cpu: 100m
+              memory: 64Mi
+            limits:
+              cpu: 500m
+              memory: 128Mi
           ports:
             - containerPort: 8000
               protocol: TCP
