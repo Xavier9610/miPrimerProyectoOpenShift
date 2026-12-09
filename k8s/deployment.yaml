@@ -4,7 +4,6 @@ metadata:
   name: mi-segunda-app
   namespace: vm-alumno-29
 spec:
-  replicas: 5
   selector:
     matchLabels:
       app: mi-segunda-app
