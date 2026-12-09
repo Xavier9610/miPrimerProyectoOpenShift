@@ -2,7 +2,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: mi-segunda-app
-  namespace: vm-alumno-29
+  namespace: patricioga1996-dev
 spec:
   selector:
     matchLabels:
